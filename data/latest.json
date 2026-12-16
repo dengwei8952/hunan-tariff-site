@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15 14:27:22",
+  "updated": "2026-12-16 08:52:05",
   "default": "hunan",
   "sections": [
     {
       "section": "quanguo",
       "name": "全网(全国)",
-      "total": 1537,
-      "updated": "2026-12-15 14:26:53"
+      "total": 1525,
+      "updated": "2026-12-16 08:51:09"
     },
     {
       "section": "anhui",
@@ -90,7 +90,7 @@
       "section": "hunan",
       "name": "湖南",
       "total": 1544,
-      "updated": "2026-12-15 14:27:22"
+      "updated": "2026-12-16 08:52:05"
     },
     {
       "section": "jiangsu",
@@ -195,7 +195,7 @@
       "updated": "2026-09-12 15:51:00"
     }
   ],
-  "quanguo_total": 1537,
+  "quanguo_total": 1525,
   "prov_total": 42758,
   "prov_dist": {
     "个人资费": {
@@ -675,9 +675,9 @@
   "hunan_total": 1544,
   "dist": {
     "个人资费": {
-      "套餐": 58,
       "营销活动": 6,
-      "加装包": 1471
+      "套餐": 58,
+      "加装包": 1459
     },
     "政企资费": {
       "加装包": 2
