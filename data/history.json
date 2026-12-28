@@ -1,327 +1,5 @@
 [
   {
-    "ts": "2026-10-20 13:20:38",
-    "quanguo": {
-      "added": 0,
-      "removed": 0,
-      "modified": 1,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": [
-        "新通话-点亮屏幕视玩AI包"
-      ],
-      "modified_details": {
-        "新通话-点亮屏幕视玩AI包": [
-          {
-            "field": "下线日期",
-            "from": "2027年12月31日",
-            "to": "2026年10月20日"
-          }
-        ]
-      },
-      "modified_before": {
-        "新通话-点亮屏幕视玩AI包": {
-          "资费标准": "10元/月",
-          "方案编号": "25JT208138",
-          "资费类型": "加装包",
-          "归属": "个人资费",
-          "适用范围": "适用省份用户",
-          "适用地区": "安徽、北京、重庆、福建、广东、甘肃、广西、贵州、河南、湖北、河北、海南、黑龙江、湖南、吉林、江苏、辽宁、内蒙古、宁夏、青海、四川、山东、上海、陕西、山西、天津、新疆、西藏、云南、浙江",
-          "销售渠道": "线下及线上渠道,江苏省仅线上渠道",
-          "上线日期": "2024年12月3日",
-          "下线日期": "2027年12月31日",
-          "有效期限": "有效期3年，如双方在有效期届满前无异议，有效期自动续展，每次续展3年",
-          "在网要求": "无",
-          "退订方式": "中国移动APP，10086，营业厅",
-          "违约责任": "无",
-          "国内通话": "",
-          "国内通用流量": "",
-          "定向流量": "",
-          "宽带": "",
-          "移动高清": "",
-          "权益": "",
-          "超出资费说明": "",
-          "其他服务内容": "1、订购期间，可将带有“体验”或“VIP”标识的视频素材设置为点亮屏幕。\n2、订购期间，可使用点亮屏幕AI广场内的【AI换脸 创意变身】服务，创作生成的视频内容支持设置为点亮屏幕。每月创作总次数上限为60次（“AI换脸 创意变身”内所有创作服务共用该次数），当月未使用完的创作次数，下月会自动重置清零，不支持累积。\n3、订购期间，订购用户设置点亮屏幕后，当他人（作为主叫，且需使用支持VoLTE视频通话的安卓或鸿蒙手机）通过语音通话拨打订购用户（被叫）的电话接通后，他人（主叫用户）可在通话中看见订购用户设置的点亮屏幕（订购用户自己不可见）。\n4、本资费不含基础通话（语音、视频通话）费用。",
-          "其他说明": ""
-        }
-      },
-      "modified_after": {
-        "新通话-点亮屏幕视玩AI包": {
-          "资费标准": "10元/月",
-          "方案编号": "25JT208138",
-          "资费类型": "加装包",
-          "归属": "个人资费",
-          "适用范围": "适用省份用户",
-          "适用地区": "安徽、北京、重庆、福建、广东、甘肃、广西、贵州、河南、湖北、河北、海南、黑龙江、湖南、吉林、江苏、辽宁、内蒙古、宁夏、青海、四川、山东、上海、陕西、山西、天津、新疆、西藏、云南、浙江",
-          "销售渠道": "线下及线上渠道,江苏省仅线上渠道",
-          "上线日期": "2024年12月3日",
-          "下线日期": "2026年10月20日",
-          "有效期限": "有效期3年，如双方在有效期届满前无异议，有效期自动续展，每次续展3年",
-          "在网要求": "无",
-          "退订方式": "中国移动APP，10086，营业厅",
-          "违约责任": "无",
-          "国内通话": "",
-          "国内通用流量": "",
-          "定向流量": "",
-          "宽带": "",
-          "移动高清": "",
-          "权益": "",
-          "超出资费说明": "",
-          "其他服务内容": "1、订购期间，可将带有“体验”或“VIP”标识的视频素材设置为点亮屏幕。\n2、订购期间，可使用点亮屏幕AI广场内的【AI换脸 创意变身】服务，创作生成的视频内容支持设置为点亮屏幕。每月创作总次数上限为60次（“AI换脸 创意变身”内所有创作服务共用该次数），当月未使用完的创作次数，下月会自动重置清零，不支持累积。\n3、订购期间，订购用户设置点亮屏幕后，当他人（作为主叫，且需使用支持VoLTE视频通话的安卓或鸿蒙手机）通过语音通话拨打订购用户（被叫）的电话接通后，他人（主叫用户）可在通话中看见订购用户设置的点亮屏幕（订购用户自己不可见）。\n4、本资费不含基础通话（语音、视频通话）费用。",
-          "其他说明": ""
-        }
-      }
-    },
-    "anhui": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "beijing": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "chongqing": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "fujian": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "gansu": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "guangdong": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "guangxi": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "guizhou": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "hainan": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "hebei": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "heilongjiang": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "henan": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "hubei": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "hunan": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "jiangsu": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "jiangxi": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "jilin": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "liaoning": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "neimenggu": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "ningxia": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "qinghai": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "shaanxi": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "shandong": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "shanghai": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "shanxi": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "sichuan": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "tianjin": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "xinjiang": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "xizang": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "yunnan": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    },
-    "zhejiang": {
-      "added": 0,
-      "removed": 0,
-      "modified": 0,
-      "added_names": [],
-      "removed_names": [],
-      "modified_names": []
-    }
-  },
-  {
     "ts": "2026-10-21 13:21:24",
     "quanguo": {
       "added": 0,
@@ -44909,6 +44587,544 @@
           "超出资费说明": "",
           "其他服务内容": "1、资费0元，办理立即生效，仅限当月有效，可在有效期内使用国内流量500M（不含中国港澳台地区），流量使用完毕或到期均自动失效；\n2、赠送流量使用优先级低于各类收费流量包和主套餐流量；同时订购多个赠送包时，失效时间最早的使用优先级最高。\n3、本产品流量不可共享，不可结转，不可转赠。",
           "其他说明": "无"
+        }
+      }
+    },
+    "jiangsu": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "jiangxi": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "jilin": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "liaoning": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "neimenggu": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "ningxia": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "qinghai": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "shaanxi": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "shandong": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "shanghai": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "shanxi": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "sichuan": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "tianjin": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "xinjiang": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "xizang": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "yunnan": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "zhejiang": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    }
+  },
+  {
+    "ts": "2026-12-28 15:30:06",
+    "quanguo": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "anhui": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "beijing": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "chongqing": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "fujian": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "gansu": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "guangdong": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "guangxi": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "guizhou": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "hainan": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "hebei": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "heilongjiang": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "henan": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "hubei": {
+      "added": 0,
+      "removed": 0,
+      "modified": 0,
+      "added_names": [],
+      "removed_names": [],
+      "modified_names": []
+    },
+    "hunan": {
+      "added": 1,
+      "removed": 0,
+      "modified": 4,
+      "added_names": [
+        "移动甄选会员(惠出行白金版）"
+      ],
+      "removed_names": [],
+      "modified_names": [
+        "生活消费权益券50元",
+        "生活消费权益券50元（餐饮）",
+        "生活消费权益券20元",
+        "生活消费权益券10元"
+      ],
+      "added_details": {
+        "移动甄选会员(惠出行白金版）": {
+          "资费标准": "30元/月",
+          "方案编号": "25HN214393",
+          "资费类型": "加装包",
+          "归属": "个人资费",
+          "适用范围": "湖南移动用户",
+          "适用地区": "湖南",
+          "销售渠道": "线下营业厅",
+          "上线日期": "2025年9月19日",
+          "下线日期": "2026年12月31日",
+          "有效期限": "业务办理生效后有效期一年，在有效期满时，如任何一方未向对方提出终止或变更要求，自动延期一年，以此类推。",
+          "在网要求": "无",
+          "退订方式": "线下营业厅、客服热线、中国移动APP",
+          "违约责任": "无",
+          "国内通话": "",
+          "国内通用流量": "",
+          "定向流量": "",
+          "宽带": "",
+          "移动高清": "",
+          "权益": "移动甄选铂金会员、12580惠出行白金会员",
+          "超出资费说明": "",
+          "其他服务内容": "1.办理规则：当月订购，立即生效。\n2.退订规则：当月退订，次月生效。\n3.移动甄选铂金会员（每月可享2张兑换券、1张5折购券、可在甄选超市以会员优惠价订购权益产品，加赠10元话费券(满100送10)+5张1G通用流量日包兑换券）；12580惠出行白金会员（微信搜索“12580惠出行”小程序，每月加油特惠、出行代金券任选其一，具体权益以登录后页面展示为准）。",
+          "其他说明": "办理本产品后同步开通12580惠出行白金会员（编号：25JT214025）和移动甄选铂金会员（编号：25HN214202）。上述两款产品与主产品同开同停，仅同开的两款产品包月费用同步减免，主产品资费保持不变。"
+        }
+      },
+      "modified_details": {
+        "生活消费权益券50元": [
+          {
+            "field": "适用地区",
+            "from": "",
+            "to": "湖南"
+          },
+          {
+            "field": "下线日期",
+            "from": "2050年12月31日",
+            "to": "2026年12月31日"
+          }
+        ],
+        "生活消费权益券50元（餐饮）": [
+          {
+            "field": "适用地区",
+            "from": "",
+            "to": "湖南"
+          },
+          {
+            "field": "下线日期",
+            "from": "2050年12月31日",
+            "to": "2026年12月31日"
+          }
+        ],
+        "生活消费权益券20元": [
+          {
+            "field": "适用地区",
+            "from": "",
+            "to": "湖南"
+          },
+          {
+            "field": "下线日期",
+            "from": "2050年12月31日",
+            "to": "2026年12月31日"
+          }
+        ],
+        "生活消费权益券10元": [
+          {
+            "field": "适用地区",
+            "from": "",
+            "to": "湖南"
+          },
+          {
+            "field": "下线日期",
+            "from": "2050年12月31日",
+            "to": "2026年12月31日"
+          }
+        ]
+      },
+      "modified_before": {
+        "生活消费权益券50元": {
+          "资费标准": "50元/次",
+          "方案编号": "24HN201684",
+          "资费类型": "加装包",
+          "归属": "个人资费",
+          "适用范围": "湖南移动在网客户",
+          "适用地区": "",
+          "销售渠道": "线上",
+          "上线日期": "2024年9月26日",
+          "下线日期": "2050年12月31日",
+          "有效期限": "产品当月有效，到期自动失效，权益有效期请使用本手机号登录权益方官方渠道进行查看。",
+          "在网要求": "无",
+          "退订方式": "一次性短期包，到期自动退订，不可主动退订",
+          "违约责任": "无",
+          "国内通话": "",
+          "国内通用流量": "",
+          "定向流量": "",
+          "宽带": "",
+          "移动高清": "",
+          "权益": "业务包含银生活消费权益券50(元)",
+          "超出资费说明": "",
+          "其他服务内容": "1、有效期：订购后有效期6个月\n2、生效规则: 订购后立即生效\n3、退订规则：到期后自动退订",
+          "其他说明": ""
+        },
+        "生活消费权益券50元（餐饮）": {
+          "资费标准": "50元/次",
+          "方案编号": "24HN201683",
+          "资费类型": "加装包",
+          "归属": "个人资费",
+          "适用范围": "湖南移动在网客户",
+          "适用地区": "",
+          "销售渠道": "线上",
+          "上线日期": "2024年9月26日",
+          "下线日期": "2050年12月31日",
+          "有效期限": "产品当月有效，到期自动失效，权益有效期请使用本手机号登录权益方官方渠道进行查看。",
+          "在网要求": "无",
+          "退订方式": "一次性短期包，到期自动退订，不可主动退订",
+          "违约责任": "无",
+          "国内通话": "",
+          "国内通用流量": "",
+          "定向流量": "",
+          "宽带": "",
+          "移动高清": "",
+          "权益": "业务包含银联生活消费权益券50(元)（餐饮）",
+          "超出资费说明": "",
+          "其他服务内容": "1、有效期：优惠有效期一个月\n2、生效规则: 办理成功后立即生效。\n3、退订规则：到期自动退订",
+          "其他说明": ""
+        },
+        "生活消费权益券20元": {
+          "资费标准": "20元/次",
+          "方案编号": "24HN201682",
+          "资费类型": "加装包",
+          "归属": "个人资费",
+          "适用范围": "湖南移动在网客户",
+          "适用地区": "",
+          "销售渠道": "线上",
+          "上线日期": "2024年9月26日",
+          "下线日期": "2050年12月31日",
+          "有效期限": "产品当月有效，到期自动失效，权益有效期请使用本手机号登录权益方官方渠道进行查看。",
+          "在网要求": "无",
+          "退订方式": "一次性短期包，到期自动退订，不可主动退订",
+          "违约责任": "无",
+          "国内通话": "",
+          "国内通用流量": "",
+          "定向流量": "",
+          "宽带": "",
+          "移动高清": "",
+          "权益": "业务包含银联生活消费权益券20(元)",
+          "超出资费说明": "",
+          "其他服务内容": "1、有效期：优惠有效期一个月\n2、生效规则: 办理成功后立即生效。\n3、退订规则：到期自动退订",
+          "其他说明": ""
+        },
+        "生活消费权益券10元": {
+          "资费标准": "10元/次",
+          "方案编号": "24HN201681",
+          "资费类型": "加装包",
+          "归属": "个人资费",
+          "适用范围": "湖南移动在网客户",
+          "适用地区": "",
+          "销售渠道": "线上",
+          "上线日期": "2024年9月26日",
+          "下线日期": "2050年12月31日",
+          "有效期限": "产品当月有效，到期自动失效，权益有效期请使用本手机号登录权益方官方渠道进行查看。",
+          "在网要求": "无",
+          "退订方式": "一次性短期包，到期自动退订，不可主动退订",
+          "违约责任": "无",
+          "国内通话": "",
+          "国内通用流量": "",
+          "定向流量": "",
+          "宽带": "",
+          "移动高清": "",
+          "权益": "业务包含银联生活消费权益券10(元)",
+          "超出资费说明": "",
+          "其他服务内容": "1、有效期：优惠有效期一个月\n2、生效规则: 办理成功后立即生效。\n3、退订规则：到期自动退订",
+          "其他说明": ""
+        }
+      },
+      "modified_after": {
+        "生活消费权益券50元": {
+          "资费标准": "50元/次",
+          "方案编号": "24HN201684",
+          "资费类型": "加装包",
+          "归属": "个人资费",
+          "适用范围": "湖南移动在网客户",
+          "适用地区": "湖南",
+          "销售渠道": "线上",
+          "上线日期": "2024年9月26日",
+          "下线日期": "2026年12月31日",
+          "有效期限": "产品当月有效，到期自动失效，权益有效期请使用本手机号登录权益方官方渠道进行查看。",
+          "在网要求": "无",
+          "退订方式": "一次性短期包，到期自动退订，不可主动退订",
+          "违约责任": "无",
+          "国内通话": "",
+          "国内通用流量": "",
+          "定向流量": "",
+          "宽带": "",
+          "移动高清": "",
+          "权益": "业务包含银生活消费权益券50(元)",
+          "超出资费说明": "",
+          "其他服务内容": "1、有效期：订购后有效期6个月\n2、生效规则: 订购后立即生效\n3、退订规则：到期后自动退订",
+          "其他说明": ""
+        },
+        "生活消费权益券50元（餐饮）": {
+          "资费标准": "50元/次",
+          "方案编号": "24HN201683",
+          "资费类型": "加装包",
+          "归属": "个人资费",
+          "适用范围": "湖南移动在网客户",
+          "适用地区": "湖南",
+          "销售渠道": "线上",
+          "上线日期": "2024年9月26日",
+          "下线日期": "2026年12月31日",
+          "有效期限": "产品当月有效，到期自动失效，权益有效期请使用本手机号登录权益方官方渠道进行查看。",
+          "在网要求": "无",
+          "退订方式": "一次性短期包，到期自动退订，不可主动退订",
+          "违约责任": "无",
+          "国内通话": "",
+          "国内通用流量": "",
+          "定向流量": "",
+          "宽带": "",
+          "移动高清": "",
+          "权益": "业务包含银联生活消费权益券50(元)（餐饮）",
+          "超出资费说明": "",
+          "其他服务内容": "1、有效期：优惠有效期一个月\n2、生效规则: 办理成功后立即生效。\n3、退订规则：到期自动退订",
+          "其他说明": ""
+        },
+        "生活消费权益券20元": {
+          "资费标准": "20元/次",
+          "方案编号": "24HN201682",
+          "资费类型": "加装包",
+          "归属": "个人资费",
+          "适用范围": "湖南移动在网客户",
+          "适用地区": "湖南",
+          "销售渠道": "线上",
+          "上线日期": "2024年9月26日",
+          "下线日期": "2026年12月31日",
+          "有效期限": "产品当月有效，到期自动失效，权益有效期请使用本手机号登录权益方官方渠道进行查看。",
+          "在网要求": "无",
+          "退订方式": "一次性短期包，到期自动退订，不可主动退订",
+          "违约责任": "无",
+          "国内通话": "",
+          "国内通用流量": "",
+          "定向流量": "",
+          "宽带": "",
+          "移动高清": "",
+          "权益": "业务包含银联生活消费权益券20(元)",
+          "超出资费说明": "",
+          "其他服务内容": "1、有效期：优惠有效期一个月\n2、生效规则: 办理成功后立即生效。\n3、退订规则：到期自动退订",
+          "其他说明": ""
+        },
+        "生活消费权益券10元": {
+          "资费标准": "10元/次",
+          "方案编号": "24HN201681",
+          "资费类型": "加装包",
+          "归属": "个人资费",
+          "适用范围": "湖南移动在网客户",
+          "适用地区": "湖南",
+          "销售渠道": "线上",
+          "上线日期": "2024年9月26日",
+          "下线日期": "2026年12月31日",
+          "有效期限": "产品当月有效，到期自动失效，权益有效期请使用本手机号登录权益方官方渠道进行查看。",
+          "在网要求": "无",
+          "退订方式": "一次性短期包，到期自动退订，不可主动退订",
+          "违约责任": "无",
+          "国内通话": "",
+          "国内通用流量": "",
+          "定向流量": "",
+          "宽带": "",
+          "移动高清": "",
+          "权益": "业务包含银联生活消费权益券10(元)",
+          "超出资费说明": "",
+          "其他服务内容": "1、有效期：优惠有效期一个月\n2、生效规则: 办理成功后立即生效。\n3、退订规则：到期自动退订",
+          "其他说明": ""
         }
       }
     },
